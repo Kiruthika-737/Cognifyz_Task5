@@ -1,5 +1,5 @@
 # 🛒 Stationery Stock Management System  
-### Level 2 – Task 5 (API Integration & Front-End Interaction)
+### API Integration & Front-End Interaction
 
 This project is developed as part of **Cognifyz Technologies Internship (Web Development – Level 2)**.  
 It demonstrates full-stack integration between a **Node.js + Express backend** and a **React.js frontend** to manage stationery stock details.
